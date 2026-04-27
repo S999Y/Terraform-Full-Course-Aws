@@ -14,7 +14,6 @@ override.tf.json
 *_override.tf.json
 
 # IDE files
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -32,3 +31,5 @@ lessons/day15/vpc-peering-demo-east.pem
 
 
 *.pem
+config.bat
+node_modules
